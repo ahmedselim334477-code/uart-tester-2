@@ -5,7 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        - run: unzip -o "uart-tester-project(1).zip"
+        - run:- run: unzip -o "uart-tester-project(1).zip"`
+4
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
