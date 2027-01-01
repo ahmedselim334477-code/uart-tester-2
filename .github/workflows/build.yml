@@ -6,6 +6,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o "uart-tester-project(1).zip"
+      - run: sed -i "/appcompat/d" app/build.gradle
+      - run: sed -i "s|@style/Theme.AppCompat.NoActionBar|@android:style/Theme.Material.NoActionBar|" app/src/main/AndroidManifest.xml
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
